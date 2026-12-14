@@ -1,1 +1,0 @@
-from .maidta import MAIDTA
